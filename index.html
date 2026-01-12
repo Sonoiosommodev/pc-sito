@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC Custom Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>PC Custom Shop</h1>
+    <nav>
+        <ul>
+            <li><a href="#gaming">Gaming</a></li>
+            <li><a href="#lavoro">Lavoro</a></li>
+            <li><a href="#casual">Casual</a></li>
+            <li><a href="#carrello">Carrello</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="gaming" class="category">
+    <h2>PC Gaming</h2>
+    <div class="card">
+        <h3>Gaming Beast</h3>
+        <p>RTX 4070 • Ryzen 7 • 32GB RAM</p>
+        <p class="price">€1899</p>
+        <button onclick="aggiungiAlCarrello('Gaming Beast', 1899)">Aggiungi al carrello</button>
+    </div>
+</section>
+
+<section id="lavoro" class="category">
+    <h2>PC da Lavoro</h2>
+    <div class="card">
+        <h3>Workstation Pro</h3>
+        <p>Intel i7 • 32GB RAM • SSD 1TB</p>
+        <p class="price">€1499</p>
+        <button onclick="aggiungiAlCarrello('Workstation Pro', 1499)">Aggiungi al carrello</button>
+    </div>
+</section>
+
+<section id="casual" class="category">
+    <h2>PC Casual</h2>
+    <div class="card">
+        <h3>Everyday PC</h3>
+        <p>Intel i5 • 16GB RAM • SSD 512GB</p>
+        <p class="price">€899</p>
+        <button onclick="aggiungiAlCarrello('Everyday PC', 899)">Aggiungi al carrello</button>
+    </div>
+</section>
+
+<section id="carrello" class="category">
+    <h2>Carrello</h2>
+    <ul id="lista-carrello"></ul>
+    <h3 id="totale">Totale: €0</h3>
+
+    <h2>Metodo di pagamento</h2>
+    <button onclick="paga('carta')">Paga con Carta</button>
+    <button onclick="paga('paypal')">Paga con PayPal</button>
+    <button onclick="paga('rate')">Paga a Rate</button>
+
+    <p id="messaggio-pagamento"></p>
+</section>
+
+<footer>
+    <p>© 2026 PC Custom Shop - Tutti i diritti riservati</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
